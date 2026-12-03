@@ -1,0 +1,6 @@
+{
+  "name": "GODBOT - Unbeatable Paper.io Chrome & Opera Extension",
+  "description": "Production-ready Chrome & Opera extension for paperio.site with pro-player video imitation heuristics, 16-ray vision radar, and dual Safe & Predator modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

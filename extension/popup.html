@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PaperIO Pilot</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="mark">P</span>
+        <div>
+          <h1>PaperIO Pilot</h1>
+          <p>Human-Level Strategic Steering</p>
+        </div>
+      </header>
+
+      <section class="status-card">
+        <div>
+          <span class="eyebrow">AUTOPILOT</span>
+          <strong id="status">Paused</strong>
+        </div>
+        <button id="toggle" class="toggle" type="button" aria-pressed="false">Start</button>
+      </section>
+
+      <div class="mode-section">
+        <label class="eyebrow">TACTICAL MODE</label>
+        <div class="mode-grid">
+          <button id="modeSafe" class="mode-btn active" type="button">
+            🛡️ Safe Player
+            <small>Border Sweeper & U-Turns</small>
+          </button>
+          <button id="modePredator" class="mode-btn" type="button">
+            ⚔️ Predator
+            <small>Trail Ambush</small>
+          </button>
+        </div>
+      </div>
+
+      <section class="info-card">
+        <div class="info-header">Human Rules Active</div>
+        <ul class="rule-list">
+          <li><strong>Border Anchor:</strong> Slides along outer wall highway.</li>
+          <li><strong>Smooth U-Turns:</strong> Never 180° into self; arcs on parallel path.</li>
+          <li><strong>Home Safety:</strong> Holds ground inside base when enemies approach.</li>
+        </ul>
+      </section>
+
+      <div id="notice" class="notice" role="status">Open paperio.site to use the helper.</div>
+
+      <footer>
+        <span>Shortcut: <kbd>B</kbd> toggles autopilot</span>
+        <button id="open" type="button">Open game ↗</button>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
